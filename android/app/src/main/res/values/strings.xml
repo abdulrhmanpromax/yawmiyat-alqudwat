@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">يوميات القدوات</string>
+    <string name="title_activity_main">يوميات القدوات</string>
+    <string name="package_name">com.yawmiyat.alqudwat</string>
+    <string name="custom_url_scheme">com.yawmiyat.alqudwat</string>
+</resources>

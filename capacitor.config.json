@@ -1,0 +1,25 @@
+{
+  "appId": "com.yawmiyat.alqudwat",
+  "appName": "يوميات القدوات",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0E1110",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1000,
+      "launchAutoHide": true,
+      "backgroundColor": "#0E1110",
+      "androidSplashResourceName": "splash",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0E1110",
+      "overlaysWebView": false
+    }
+  }
+}
